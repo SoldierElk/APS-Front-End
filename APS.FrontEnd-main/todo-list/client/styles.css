@@ -1,0 +1,31 @@
+:root{
+--bg:#000000;
+--card:#ffffff;
+--accent:#2563eb;
+--muted:#6b7280;
+}
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, Arial, sans-serif;margin:0;background:var(--bg);color:#111}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:1rem 2rem;background:var(--card);box-shadow:0 2px 8px rgba(0,0,0,0.04)}
+.container{max-width:900px;margin:2rem auto;padding:0 1rem}
+.card{background:var(--card);padding:1rem;border-radius:8px;box-shadow:0 1px 6px rgba(16,24,40,0.04);}
+.auth-card{max-width:420px;margin:5rem auto;padding:2rem}
+h1,h2,h3{margin:0 0 1rem 0}
+input,textarea,button{font:inherit}
+input,textarea{width:100%;padding:.6rem;border:1px solid #e6e6f0;border-radius:6px;margin-bottom:.6rem}
+button{padding:.6rem 1rem;border-radius:8px;border:0;cursor:pointer}
+.primary{background:var(--accent);color:#fff}
+.outline{background:transparent;border:1px solid #ddd;padding:.5rem .8rem}
+.muted{color:var(--muted)}
+.new-task{margin-bottom:1rem}
+.tasks-list ul{list-style:none;padding:0;margin:0}
+.tasks-list li{display:flex;justify-content:space-between;align-items:center;padding:.6rem;border-bottom:1px solid #f0f0f3}
+.task-info{max-width:75%}
+.task-title{font-weight:600}
+.task-actions button{margin-left:.5rem}
+.modal{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.4)}
+.modal.hidden{display:none}
+.modal-content{width:100%;max-width:520px}
+.modal-actions{display:flex;justify-content:flex-end;gap:.5rem;margin-top:.5rem}
+a{color:var(--accent)}
+@media(min-width:800px){.container{padding:0}}

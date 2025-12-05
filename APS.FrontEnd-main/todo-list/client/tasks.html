@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Minhas Tarefas - Todo List</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="topbar">
+<h2>Todo List</h2>
+<div>
+<span id="userName" class="muted"></span>
+<button id="logoutBtn" class="outline">Sair</button>
+</div>
+</header>
+
+
+<main class="container">
+<section class="card new-task">
+<h3>Criar nova tarefa</h3>
+<form id="createTaskForm">
+<input id="taskTitle" type="text" placeholder="Título" required />
+<textarea id="taskDescription" placeholder="Descrição (opcional)"></textarea>
+<button type="submit" class="primary">Adicionar</button>
+</form>
+</section>
+
+
+<section class="card tasks-list">
+<h3>Suas tarefas</h3>
+<ul id="tasks"></ul>
+</section>
+</main>
+
+
+<!-- edit modal (simples) -->
+<div id="editModal" class="modal hidden">
+<div class="modal-content card">
+<h3>Editar tarefa</h3>
+<form id="editTaskForm">
+<input id="editTitle" type="text" required />
+<textarea id="editDescription"></textarea>
+<label>
+<input id="editDone" type="checkbox" /> Concluída
+</label>
+<div class="modal-actions">
+<button type="button" id="cancelEdit" class="outline">Cancelar</button>
+<button type="submit" class="primary">Salvar</button>
+</div>
+</form>
+</div>
+</div>
+
+
+<script src="scripts.js"></script>
+</body>
+</html>
